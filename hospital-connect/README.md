@@ -1,4 +1,4 @@
-# Hospital Connect (Phases 1–3)
+# Hospital Connect 
 
 Mobile-first, bilingual (**English & हिन्दी**) web platform for clinics, hospitals, and patients — built directly from the *Hospital Connect: Project Report* (December 2026).
 
