@@ -1,0 +1,14 @@
+{
+  "name": "hospital-connect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hospital Connect — Mobile-first OPD Queue, Appointments, E-Prescriptions, Medical Records, Bed/Blood Stock & Emergency Platform (Phases 1–3)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed"
+  }
+}
